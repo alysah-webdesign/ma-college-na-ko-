@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, serif;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-image: url('https://i.pinimg.com/1200x/0d/8a/6a/0d8a6af43f9a5555f2063bdc72db6734.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Sparkle title */
+.sparkle {
+  animation: sparkle 1.8s infinite alternate;
+}
+
+@keyframes sparkle {
+  0% {
+    text-shadow: 1px 2px 5px gray, 0 0 5px #fff;
+  }
+  100% {
+    text-shadow: 1px 2px 5px gray, 0 0 20px #ff69b4;
+  }
+}
+
+/* ===== NAVIGATION ===== */
+ul.topnav {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background-color: pink;
+}
+
+ul.topnav li a {
+  padding: 14px 16px;
+  display: block;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+ul.topnav li a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+/* ===== TOGGLE PANELS ===== */
+.toggle-container {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.toggle-btn {
+  width: 100%;
+  padding: 15px;
+  margin-top: 12px;
+  font-size: 18px;
+  background: #ff9eb5;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.toggle-btn:hover {
+  background: #ff6f91;
+}
+
+.toggle-panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease;
+  background: #ffe6ee;
+  border-radius: 10px;
+  margin-top: 8px;
+  text-align: center;
+}
+
+.toggle-panel img {
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.toggle-panel p {
+  padding: 15px;
+  font-size: 16px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1 class="sparkle">Ma, College na 'ko!</h1>
+</header>
+
+<ul class="topnav">
+  <li><a href="webdraft.html">Home</a></li>
+  <li><a href="freshmanyear.html">Experience</a></li>
+  <li><a href="https://web.facebook.com/alysahmellapelingon">Contact</a></li>
+</ul>
+
+<div class="toggle-container">
+
+  <button class="toggle-btn" onclick="togglePanel('achievements')">
+    🏆 Achievements
+  </button>
+  <div id="achievements" class="toggle-panel">
+    <img src="C:\Users\cfp88\OneDrive\Desktop\2nd Sem Modules'\ITCOM\537857036_1928044444733856_3807306516464947728_n.jpg">
+    <p>My first competition in college was the ASEAN Quiz Bowl. I took the risk of joining a contest I've never had much experience of, but I knew to myself I had the capacity to prepare for it. It wasn't easy as I was studying under pressure and nervousness, I even cried one time because I thought I couldn't do it. I wasn't alone, I was in a team with two Juniors in College. I'm glad I was able to do practice quizzes with them and it made studying more fun. When the day of the competition came, it was all about enjoying. Unfortunately, we didn't place, but I think it was an experience worth remembering.</p>
+ <img src="C:\Users\cfp88\OneDrive\Desktop\2nd Sem Modules'\ITCOM\b4203ef0-35a4-4628-91b8-d79357566651.jpeg">
+<p>I've been doing journalism since elementary and to my surprise, until college. My category is Editorial Cartooning and I was so stoked when my name was called for first place!</p>
+ <img src="C:\Users\cfp88\OneDrive\Desktop\2nd Sem Modules'\ITCOM\89f0bab3-ef92-42e5-b6db-60d7bd72364f.jpeg">
+<p>Winning 3rd place in the World AIDS Day poster-making contest was a proud and meaningful achievement. It showed me that art can be a powerful way to raise awareness and advocate for important social issues.</p>
+  </div>
+  <button class="toggle-btn" onclick="togglePanel('boarding')">
+    🏠 Boarding Life
+  </button>
+  <div id="boarding" class="toggle-panel">
+    <img src="C:\Users\cfp88\OneDrive\Desktop\2nd Sem Modules'\ITCOM\98c10647-f424-432f-9d2e-0e68d477d756.jpeg">
+    <p>Life of a student, isnt easy. I choose to stay in a boarding house instead of commuting back and forth every day. On my first night boarding, I felt alone and homesick while eating dinner alone as I was used to spending my dinners with family or friends. This loneliness has taught me independence, to go through my everyday challenges alone.
+ </p>
+  </div>
+
+  <button class="toggle-btn" onclick="togglePanel('fun')">
+    🎉 Fun at Campus
+  </button>
+  <div id="fun" class="toggle-panel">
+    <img src="C:\Users\cfp88\Downloads\7908533b-3c79-40a3-8157-6dba164b60b7.jpg">
+    <p>Eversince I've stepped foot on campus, I became more engaged with the activities they had in store for me. The first connection I’ve had with the people in CCIS is the pubmat team. I’ve met people who told me about their experiences, gave me advice, and referred me to other people for more connections. Next was the Student Council where I got exposed to the leadership environment in UA specifically in CCIS. All of these interactions were worthwhile having as it plays a part in developing my social skills in college. 
+</p>
+  </div>
+
+</div>
+
+<script>
+function togglePanel(id) {
+  const panel = document.getElementById(id);
+  if (panel.style.maxHeight) {
+    panel.style.maxHeight = null;
+  } else {
+    panel.style.maxHeight = panel.scrollHeight + "px";
+  }
+}
+</script>
+
+</body>
+</html>
