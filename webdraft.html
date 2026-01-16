@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  background-image: url('https://i.pinimg.com/1200x/0d/8a/6a/0d8a6af43f9a5555f2063bdc72db6734.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Sparkle */
+.sparkle {
+  font-family: Georgia;
+  animation: sparkle 1.8s infinite alternate;
+}
+
+@keyframes sparkle {
+  0% {
+    text-shadow: 1px 2px 5px gray, 0 0 5px #fff;
+  }
+  100% {
+    text-shadow: 1px 2px 5px gray, 0 0 20px #ff69b4;
+  }
+}
+
+/* Navigation */
+ul.topnav {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background-color: pink;
+}
+
+ul.topnav li a {
+  padding: 14px 16px;
+  display: block;
+  color: white;
+  font-family: Georgia;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+ul.topnav li a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+/* 3-column layout */
+.flex-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Left & Right panels */
+.side-box {
+  background-color: #ffe4ec;
+  padding: 15px;
+  border-radius: 8px;
+  flex: 1;
+}
+
+/* Center content */
+.main-content {
+  flex: 3;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .flex-container {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1 class="sparkle">Ma, College na 'ko!</h1>
+</header>
+
+<ul class="topnav">
+  <li><a href="webdraft">Home</a></li>
+  <li><a href="freshmanyear.html">Experience</a></li>
+  <li><a href="https://web.facebook.com/alysahmellapelingon">Contact</a></li>
+</ul> 
+
+<!-- LEFT PANEL -->
+<div class="flex-container">
+  <div class="side-box">
+    <h2>About me!</h2>
+ <div class="frame">
+    <img src="C:\Users\cfp88\OneDrive\Desktop\2nd Sem Modules'\ITCOM\a0dfc62d-2c50-44d3-aed4-cccb577a7462.jpeg" alt="Campus Life Adventures">
+    <div class="caption">uh/li/suh</div>
+  </div>
+    <p style="font-family: georgia, serif; text-align: center; line-height: 1.5;">
+  Hi there! I am Alysah Victoria Pelingon, a first year student at the University of Antique. I study Computer Science under the 
+  <b><a href="https://www.facebook.com/ccis.ua" target="_blank" style="text-decoration: none; color: inherit;">
+    College of Computing and Information Sciences
+  </a></b>.
+</p><br>
+<p style="font-family: georgia, serif; text-align: center; line-height: 1.5;">I am the Department Board 1 of the CCIS student council, a staffer of CCIS Publication, who involves herself in a range of activities and competitions here in the University. When I'm not in action in campus, I make publication material for the Computer Science facebook page. This was also an opportunity to put my skills to the test and practice to improve at every post.</p>
+<h2>My Hobbies and Interests</h2>
+<ul>Minute Cryptic</ul>
+<ul>Language learning</ul>
+<ul>Drawing</ul>
+<ul>Games</ul>
+<ul>Sleeping</ul>
+   </div>
+  
+
+  <!-- CENTER -->
+  <div class="main-content">
+    
+    <h1 style="text-align: center;color:  #EA43A4;">Welcome!</h1>
+    <p style="font-family: georgia, serif; text-align: center; line-height: 1.5;">College life is a journey of discovery—full of challenges, growth, late nights, and unforgettable moments. This personal blog is a space where I share my experiences as a college student, from academic struggles and small victories to friendships, lessons learned, and everyday realities on campus. Through honest stories and reflections, this blog captures what it’s really like to navigate college life, one step at a time.</p>
+    <br>
+    <p style="font-family: georgia, serif; text-align: center; line-height: 1.5;">Before I enrolled to University of Antique, I almost landed myself in the campus of a State University in Iloilo. I thought I’d get to live the life I imagined there but the page turns too much and you find yourself in a different book. 
+
+I seemed reluctant to spend my time here at UA. I didn’t want to make friends, be involved, just because I didn’t get in my dream school. Every since the first day the pages of my book began to be overfilled with experiences, my once empty heart became so full of life. I made friends and connections that got me out of my comfort zone!
+</p>
+
+   <style>
+  .bingo-table {
+    width: 100%;
+    max-width: 500px;
+    border-collapse: collapse;
+    margin: auto;
+    font-family: Arial, sans-serif;
+  }
+
+  .bingo-table td {
+    border: 2px solid #ff9eb5;
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+    background: #ffe6ee;
+    cursor: pointer;
+    transition: 0.3s;
+    user-select: none;
+  }
+
+  .bingo-table td.checked {
+    background: #ff5c8a;
+    color: #fff;
+    text-decoration: line-through;
+  }
+</style>
+
+<style>
+  /* keeps the table from stretching or pushing panels */
+  .bingo-wrap {
+    max-width: 360px;
+    width: 100%;
+  }
+
+  .bingo-table {
+    width: auto;            /* NOT full width */
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+  }
+
+  .bingo-table td {
+    border: 2px solid #ff9eb5;
+    padding: 10px;
+    text-align: center;
+    font-size: 13px;
+    background: #ffe6ee;
+    cursor: pointer;
+    transition: 0.3s;
+    user-select: none;
+  }
+
+  .bingo-table td.checked {
+    background: #ff5c8a;
+    color: #fff;
+    text-decoration: line-through;
+  }
+</style>
+
+<style>
+  /* MAIN LAYOUT FIX */
+  .page-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .left-panel{
+    flex: 1;
+    min-width: 180px;
+  }
+
+  .center-content {
+    flex: 0 0 auto;
+  }
+
+  /* BINGO STYLES */
+  .bingo-table {
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+  }
+
+  .bingo-table td {
+    border: 2px solid #ff9eb5;
+    padding: 10px;
+    text-align: center;
+    font-size: 13px;
+    background: #ffe6ee;
+    cursor: pointer;
+    transition: 0.3s;
+    user-select: none;
+  }
+
+  .bingo-table td.checked {
+    background: #ff5c8a;
+    color: #fff;
+    text-decoration: line-through;
+  }
+
+  /* RESPONSIVE (STACK ONLY ON SMALL SCREENS) */
+  @media (max-width: 768px) {
+    .page-layout {
+      flex-direction: column;
+    }
+  }
+</style>
+
+
+  <div class="center-content">
+    <table class="bingo-table">
+     <h1 class="pop-title" onclick="rePop(this)"
+    style="font-family: Georgia, serif; text-align: center; cursor: pointer;color: #EA43A4;">
+  FRESHIE BINGO
+</h1>
+
+<style>
+  .pop-title {
+    animation: pop 0.8s ease-out;
+  }
+
+  @keyframes pop {
+    0% {
+      transform: scale(0.5);
+      opacity: 0;
+    }
+    60% {
+      transform: scale(1.1);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+</style>
+
+<script>
+  function rePop(el) {
+    el.style.animation = "none";
+    el.offsetHeight; // trigger reflow
+    el.style.animation = "pop 0.8s ease-out";
+  }
+</script>
+
+      <tr>
+        <td onclick="this.classList.toggle('checked')">Cry Over Deadlines</td>
+        <td onclick="this.classList.toggle('checked')">Make a Campus Bestie</td>
+        <td onclick="this.classList.toggle('checked')">Pull an All-Nighter</td>
+        <td onclick="this.classList.toggle('checked')">Forget a Due Date</td>
+      </tr>
+      <tr>
+        <td onclick="this.classList.toggle('checked')">Survive Groupmates</td>
+        <td onclick="this.classList.toggle('checked')">Ace a Surprise Quiz</td>
+        <td onclick="this.classList.toggle('checked')">Live on Coffee</td>
+        <td onclick="this.classList.toggle('checked')">Join a Random Event</td>
+      </tr>
+      <tr>
+        <td onclick="this.classList.toggle('checked')">Get Lost on Campus</td>
+        <td onclick="this.classList.toggle('checked')">Submit at 11:59 PM</td>
+        <td onclick="this.classList.toggle('checked')">Laugh in Class</td>
+        <td onclick="this.classList.toggle('checked')">Pass a “Hard” Subject</td>
+      </tr>
+      <tr>
+        <td onclick="this.classList.toggle('checked')">Skip Sleep, Not Class</td>
+        <td onclick="this.classList.toggle('checked')">Take a Study Break</td>
+        <td onclick="this.classList.toggle('checked')">Celebrate Small Wins</td>
+        <td onclick="this.classList.toggle('checked')">Survive Freshman Year</td>
+      </tr>
+    </table>
+  </div>
+
+<div class="container" style="margin-top: 40px;">
+  <div class="frame">
+    <img src="C:\Users\cfp88\OneDrive\Desktop\2nd Sem Modules'\ITCOM\67df67bb-a4db-4101-b3be-dd1ebd905215.jpeg" alt="Late Night Study Session">
+    <div class="caption">Late Night Study Session</div>
+  </div>
+  <div class="frame">
+    <img src="C:\Users\cfp88\OneDrive\Desktop\2nd Sem Modules'\ITCOM\5e2c720a-a240-4713-ad25-3e2748b9a7b2.jpeg" alt="Campus Life">
+    <div class="caption">Campus Life</div>
+  </div>
+  <div class="frame">
+    <img src="C:\Users\cfp88\OneDrive\Desktop\2nd Sem Modules'\ITCOM\895c0f1e-df51-4a72-b568-7312ed9f6b6e.jpeg" alt="Making Campus Besties">
+    <div class="caption">Making Campus Besties</div>
+  </div>
+</div>
+
+<style>
+/* 3-column image frame styles without shadow, square images */
+.container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px; /* space between columns */
+  flex-wrap: wrap; /* responsive wrap */
+}
+
+.frame {
+  flex: 1 1 30%; /* 3 columns, responsive */
+  overflow: hidden;
+  text-align: center;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.frame img {
+  width: 100%;
+  height: 250px;          /* fixed square height */
+  object-fit: cover;       /* crop image to fill square */
+  display: block;
+  transition: transform 0.3s ease;
+  border-bottom: 1px solid #ccc;
+}
+
+.frame:hover img {
+  transform: scale(1.1); /* zoom effect */
+}
+
+.caption {
+  padding: 10px;
+  font-size: 16px;
+  background: #f5f5f5;
+}
+
+@media screen and (max-width: 900px) {
+  .frame {
+    flex: 1 1 45%; /* 2 columns on tablet */
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .frame {
+    flex: 1 1 100%; /* 1 column on mobile */
+  }
+}
+</style>
+
+
+
+
+
+</body>
+</html>
